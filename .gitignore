@@ -1,0 +1,25 @@
+# build output
+build/
+.cache/
+compile_commands.json
+
+# objects and binaries
+*.o
+*.a
+*.so
+*.out
+
+# core dumps
+core
+core.[0-9]*
+
+# editors
+*.swp
+*~
+*.un~
+.vscode/
+.idea/
+
+run.sh
+debug.sh
+build.sh
